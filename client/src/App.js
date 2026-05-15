@@ -96,17 +96,24 @@ const totalRegions = new Set(
     minHeight: "100vh",
   }}
 >
-      <h1
+    <div
   style={{
-    textAlign: "center",
-    background: "#1e293b",
+    background: "#0f172a",
     color: "white",
     padding: "20px",
     borderRadius: "10px",
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    flexWrap: "wrap",
   }}
 >
-        Blackcoffer Visualization Dashboard
-      </h1>
+  <h1>Blackcoffer Dashboard</h1>
+
+  <p style={{ fontSize: "18px" }}>
+    Data Analytics Visualization
+  </p>
+</div>
 
       <div
         style={{
